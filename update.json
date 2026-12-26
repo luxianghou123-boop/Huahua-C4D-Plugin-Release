@@ -1,39 +1,39 @@
 {
-  "version": "1.2.61",
-  "downloadUrl": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.61/HuahuaC4DPlugin-v1.2.61.exe",
-  "sha256": "9694991749c4181cd1d25e86c7378874479d299f134002388cf3b6d084284b26",
-  "fileSize": 2530884,
-  "name": "花花智能建模-C4D端 v1.2.61",
+  "version": "1.2.62",
+  "downloadUrl": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.62/HuahuaC4DPlugin-v1.2.62.exe",
+  "sha256": "dda41209a2d06876564447849831015584fade2b18e1e0bdd68f3cf323409e00",
+  "fileSize": 2524365,
+  "name": "花花智能建模-C4D端 v1.2.62",
   "notes": [
-    "墙体适配吊顶可从挤压墙和复杂多边形墙的水平顶面识别室内边界，保留墙柱凹口。",
-    "支持顶面齐平、底部高度不同的墙体与门楣。已用 21 个挤压件组成的墙组验证四种吊顶模式。"
+    "C4D 插件全部功能免费开放，无需登录、注册或兑换激活码。",
+    "移除设备绑定和定期授权验证，支持离线建模，保留匿名检查更新。"
   ],
   "forceUpdate": false,
-  "latest_version": "1.2.61",
-  "version_name": "v1.2.61-stable",
+  "latest_version": "1.2.62",
+  "version_name": "v1.2.62-stable",
   "release_notes": [
-    "墙体适配吊顶可从挤压墙和复杂多边形墙的水平顶面识别室内边界，保留墙柱凹口。",
-    "支持顶面齐平、底部高度不同的墙体与门楣。已用 21 个挤压件组成的墙组验证四种吊顶模式。"
+    "C4D 插件全部功能免费开放，无需登录、注册或兑换激活码。",
+    "移除设备绑定和定期授权验证，支持离线建模，保留匿名检查更新。"
   ],
-  "windows_installer_url": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.61/HuahuaC4DPlugin-v1.2.61.exe",
-  "mac_installer_url": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.61/HuahuaC4DPlugin-v1.2.61-manual.zip",
-  "manual_download_url": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.61/HuahuaC4DPlugin-v1.2.61-manual.zip",
-  "published_at": "2026-11-09T16:09:18.006711+08:00",
+  "windows_installer_url": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.62/HuahuaC4DPlugin-v1.2.62.exe",
+  "mac_installer_url": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.62/HuahuaC4DPlugin-v1.2.62-manual.zip",
+  "manual_download_url": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.62/HuahuaC4DPlugin-v1.2.62-manual.zip",
+  "published_at": "2026-12-26T19:01:05+08:00",
   "min_supported_c4d": "R20",
   "max_supported_c4d": "2026",
-  "releasePage": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/releases/tag/v1.2.61",
+  "releasePage": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/releases/tag/v1.2.62",
   "platforms": {
     "windows": {
-      "version": "1.2.61",
-      "downloadUrl": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.61/HuahuaC4DPlugin-v1.2.61.exe",
-      "sha256": "9694991749c4181cd1d25e86c7378874479d299f134002388cf3b6d084284b26",
-      "fileSize": 2530884
+      "version": "1.2.62",
+      "downloadUrl": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.62/HuahuaC4DPlugin-v1.2.62.exe",
+      "sha256": "dda41209a2d06876564447849831015584fade2b18e1e0bdd68f3cf323409e00",
+      "fileSize": 2524365
     },
     "mac": {
-      "version": "1.2.61",
-      "downloadUrl": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.61/HuahuaC4DPlugin-v1.2.61-manual.zip",
-      "sha256": "22caad9e1811ecd1c136e9cf2880b7f4a4b182a985d54c51aa7287604933543a",
-      "fileSize": 516452,
+      "version": "1.2.62",
+      "downloadUrl": "https://github.com/luxianghou123-boop/Huahua-C4D-Plugin-Release/raw/main/releases/v1.2.62/HuahuaC4DPlugin-v1.2.62-manual.zip",
+      "sha256": "c9a709e4d306e02e7fcbd1b2d778eefe79d3628de3f2f5dda35dd3181df3148d",
+      "fileSize": 506990,
       "packageType": "manual_zip"
     }
   }

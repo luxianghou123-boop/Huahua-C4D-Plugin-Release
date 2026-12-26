@@ -1,0 +1,2 @@
+dda41209a2d06876564447849831015584fade2b18e1e0bdd68f3cf323409e00  HuahuaC4DPlugin-v1.2.62.exe
+c9a709e4d306e02e7fcbd1b2d778eefe79d3628de3f2f5dda35dd3181df3148d  HuahuaC4DPlugin-v1.2.62-manual.zip
